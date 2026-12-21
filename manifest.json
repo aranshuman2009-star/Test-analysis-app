@@ -1,0 +1,10 @@
+{
+  "name": "JEE Test Analysis Pro 4.0",
+  "short_name": "JEE Analytics",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0c18",
+  "theme_color": "#17152d",
+  "description": "JEE mock test analytics with rapid 75-question entry and multi-cause mistake analysis",
+  "icons": []
+}
