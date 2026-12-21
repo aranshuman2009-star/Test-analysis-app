@@ -37,11 +37,16 @@ ANALYTICS NOTES
 - The revision queue threshold is a built-in heuristic, not a claim about official JEE chapter weightage.
 
 
-VERSION 4.0 UPGRADES
-- Default 75-question grid: 25 Physics, 25 Chemistry, 25 Mathematics.
-- Tap question tiles to select and edit question details.
-- Bulk status marking and subject-wise C/W/S sequence entry.
-- Multi-select incorrect-answer causes per question.
-- Per-question difficulty field.
-- Existing test history key and backup format retained for compatibility.
-- Service worker cache updated to v4.
+VERSION 3.1 NEW FEATURE
+- Syllabus tracker: add chapters by subject, set status (Not started / Learning / Practicing / Revision / Completed), track completion percentage, and add next-task notes.
+- Overall syllabus completion, completed chapters and pending chapters summary.
+- Syllabus data is stored locally and included in JSON backup/restore.
+- Syllabus chapters are also available in the question-wise chapter selector.
+
+
+Version 3.2 additions:
+- My syllabus tracks the chapters you have studied and their completion status.
+- Test syllabus tab shows the chapters covered in each recorded test.
+- When adding or editing a test, select its covered chapters from My syllabus.
+- Chapters entered in question-wise logs are also included automatically in that test's syllabus view.
+- Test coverage and personal study completion are tracked separately.
