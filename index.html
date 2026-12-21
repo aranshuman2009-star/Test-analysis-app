@@ -7,29 +7,11 @@
 <style>
 :root{--bg:#0d0c18;--panel:#171629;--panel2:#211f38;--line:#302d4b;--text:#f5f3ff;--muted:#aaa6c4;--accent:#9b8cff;--green:#5dd6a0;--red:#ff7b87;--yellow:#f5c96b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:1050px;margin:auto;padding:16px 14px 90px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}.brand{font-weight:850;letter-spacing:.08em;font-size:18px}.sub{color:var(--muted);font-size:12px}.pill{background:#292541;color:#c9c1ff;border:1px solid #474064;border-radius:30px;padding:6px 10px;font-size:11px;font-weight:700}.nav{display:flex;gap:7px;overflow:auto;padding:4px 0 14px;scrollbar-width:none}.nav button{white-space:nowrap;background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:9px 12px;border-radius:12px}.nav button.active{background:#39315e;color:white;border-color:#7668bd}.view{display:none}.view.active{display:block}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;min-width:0}.metric{font-size:27px;font-weight:800;margin:5px 0}.label{color:var(--muted);font-size:12px}.section{font-size:17px;font-weight:750;margin:20px 0 10px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.btn{border:0;border-radius:12px;background:var(--accent);color:#17152d;padding:11px 15px;font-weight:750}.btn.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}.btn.danger{background:#512a39;color:#ffdce0}.btn.small{padding:7px 10px;font-size:12px}.field{display:flex;flex-direction:column;gap:6px;margin:9px 0;flex:1;min-width:130px}.field label{font-size:12px;color:var(--muted)}input,select,textarea{width:100%;background:#100f1d;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:11px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--accent)}textarea{min-height:75px;resize:vertical}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}.full{grid-column:1/-1}.tabs{display:flex;gap:8px;margin:12px 0}.tabs button{flex:1}.hidden{display:none!important}.muted{color:var(--muted)}.bar{height:8px;background:#302d47;border-radius:9px;overflow:hidden}.bar span{display:block;height:100%;background:var(--accent);border-radius:9px}.list{display:flex;flex-direction:column;gap:8px}.item{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--panel);border:1px solid var(--line);padding:12px;border-radius:12px}.tag{font-size:11px;padding:4px 7px;border-radius:7px;background:#292541;color:#cfc8ff}.good{color:var(--green)}.bad{color:var(--red)}.warn{color:var(--yellow)}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);font-weight:600}.empty{text-align:center;color:var(--muted);padding:28px 10px}.chart{height:180px;width:100%;display:block}.notice{border:1px solid #5a4b2b;background:#292314;color:#f7dda0;padding:11px;border-radius:12px;font-size:12px;line-height:1.5}.questionrow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.bottom{position:fixed;bottom:0;left:0;right:0;background:#11101e;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:4}.bottom span{font-size:11px;color:var(--muted)}@media(max-width:650px){.grid{grid-template-columns:repeat(2,1fr)}.metric{font-size:24px}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.app{padding-left:12px;padding-right:12px}.top{align-items:flex-start}.questionrow{grid-template-columns:1fr 1fr}.questionrow .field:last-child{grid-column:1/-1}}
-
-.rapid-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.rapid-toolbar button{flex:1;min-width:110px}
-.rapid-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:12px 0}
-.rapid-q{background:#100f1d;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:9px 4px;min-height:55px}
-.rapid-q small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
-.rapid-q.correct{border-color:#397d62;background:#173328}
-.rapid-q.incorrect{border-color:#8b4650;background:#3a2028}
-.rapid-q.unattempted{border-color:#655b38;background:#302a1c}
-.rapid-q.selected{outline:2px solid var(--accent)}
-.rapid-subject{margin-top:14px;padding-top:8px;border-top:1px solid var(--line)}
-.rapid-bulk{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.rapid-help{font-size:11px;color:var(--muted);line-height:1.5}
-.cause-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
-.cause-list label{display:flex;align-items:center;gap:7px;background:#100f1d;border:1px solid var(--line);padding:8px;border-radius:9px;font-size:12px}
-.cause-list input{width:auto}
-@media(max-width:420px){.rapid-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.rapid-q{padding:7px 2px;font-size:12px}.cause-list{grid-template-columns:1fr}}
-
 </style></head>
 <body><main class="app">
-<header class="top"><div><div class="brand">JEE <span style="color:var(--accent)">ANALYTICS</span></div><div class="sub">TEST ANALYSIS PRO · YOUR PERFORMANCE COMMAND CENTRE</div></div><span class="pill">V4.0 · OFFLINE READY</span></header>
+<header class="top"><div><div class="brand">JEE <span style="color:var(--accent)">ANALYTICS</span></div><div class="sub">TEST ANALYSIS PRO · YOUR PERFORMANCE COMMAND CENTRE</div></div><span class="pill">OFFLINE READY</span></header>
 <nav class="nav" id="nav">
-<button class="active" data-view="dashboard">Dashboard</button><button data-view="tests">Tests</button><button data-view="add">+ Add test</button><button data-view="analytics">Analytics</button><button data-view="chapters">Chapters</button><button data-view="mistakes">Mistake book</button><button data-view="reports">Reports & backup</button><button data-view="settings">Settings</button>
+<button class="active" data-view="dashboard">Dashboard</button><button data-view="tests">Tests</button><button data-view="add">+ Add test</button><button data-view="analytics">Analytics</button><button data-view="chapters">Chapters</button><button data-view="syllabus">My syllabus</button><button data-view="testSyllabus">Test syllabus</button><button data-view="mistakes">Mistake book</button><button data-view="reports">Reports & backup</button><button data-view="settings">Settings</button>
 </nav>
 <section id="dashboard" class="view active">
 <div class="row between"><div><div class="section" style="margin-top:4px">Your progress</div><div class="sub">A clear picture of every test you take.</div></div><button class="btn" onclick="show('add')">＋ New test</button></div>
@@ -64,33 +46,14 @@
 <div class="notice" style="margin-top:12px">Quick entry estimates marks using the selected marking scheme. For JEE Advanced or mixed marking, use custom marking or question-wise entry for exact marks.</div>
 </div>
 <div id="detailPanel" class="card hidden" style="margin-top:12px">
-<div class="row between"><b>Rapid question entry</b><span class="tag">75-question default</span></div>
-<div class="sub" style="margin:6px 0 10px">Default: 25 Physics + 25 Chemistry + 25 Mathematics. Tap a question to select it, then use bulk actions or edit details below.</div>
-<div class="rapid-toolbar">
-<button class="btn secondary small" onclick="createDefaultQuestions()">＋ Create 75 questions</button>
-<button class="btn secondary small" onclick="setRapidMode('grid')">Grid entry</button>
-<button class="btn secondary small" onclick="setRapidMode('bulk')">Bulk entry</button>
+<div class="row between"><b>Question-wise log</b><button class="btn small" onclick="addQuestionRow()">＋ Add question</button></div>
+<div class="sub" style="margin:6px 0 12px">Log each question's subject, chapter, result, time and mistake reason.</div>
+<div id="questionRows"></div>
 </div>
-<div id="rapidGrid"></div>
-<div id="rapidBulkPanel" class="hidden">
-<div class="rapid-help">Enter results in question order for the selected subject. Use C = Correct, W = Incorrect, S = Unattempted. Example: C C W S C. Spaces, commas and new lines are accepted.</div>
-<div class="field"><label>Subject</label><select id="bulkSubject" onchange="loadBulkSubject()"><option>Physics</option><option>Chemistry</option><option>Mathematics</option></select></div>
-<div class="field"><label>Answer sequence</label><textarea id="bulkSequence" placeholder="C C W S C ..." rows="3"></textarea></div>
-<div class="row"><button class="btn small" onclick="applyBulkSequence()">Apply sequence</button><button class="btn secondary small" onclick="fillBulkRemaining()">Fill remaining as unattempted</button></div>
-</div>
-<div class="rapid-subject">
-<div class="row between"><b id="rapidEditTitle">Question details</b><span class="sub" id="rapidSelectedCount">0 selected</span></div>
-<div class="rapid-help">Select one question to edit its chapter, time, difficulty and mistake causes. For multiple selected questions, bulk status and shared chapter are available.</div>
-<div class="rapid-bulk">
-<button class="btn secondary small" onclick="bulkSetResult('Correct')">Mark Correct</button>
-<button class="btn secondary small" onclick="bulkSetResult('Incorrect')">Mark Incorrect</button>
-<button class="btn secondary small" onclick="bulkSetResult('Unattempted')">Mark Unattempted</button>
-<button class="btn secondary small" onclick="bulkSetChapter()">Set chapter for selected</button><button class="btn secondary small" onclick="bulkSetCauses()">Set causes for selected wrong</button>
-</div>
-<div id="rapidEditor" class="formgrid" style="margin-top:10px"></div>
-<div class="row" style="margin-top:10px"><button class="btn secondary small" onclick="addQuestionRow()">＋ Add extra question</button><button class="btn secondary small" onclick="clearRapidSelection()">Clear selection</button></div>
-<div id="questionRows" class="hidden"></div>
-</div>
+<div class="card" style="margin-top:12px">
+<div class="row between"><b>Chapters included in this test</b><span class="tag">Test-wise syllabus</span></div>
+<div class="sub" style="margin:6px 0 10px">Select every chapter covered by this test. This is separate from your personal study progress. Question-wise chapter entries are also added automatically.</div>
+<div id="testChapterPicker"><div class="empty">Add chapters in My syllabus first, or add a test-only chapter below.</div></div><div class="formgrid" style="margin-top:8px"><div class="field"><label>Subject for extra test chapter</label><select id="extraTestSubject"><option>Physics</option><option>Chemistry</option><option>Mathematics</option></select></div><div class="field"><label>Chapter not in My syllabus</label><input id="extraTestChapter" placeholder="Enter chapter name"></div></div><button class="btn secondary small" onclick="addCustomTestChapter()">＋ Add only to this test</button>
 </div>
 <div class="card" style="margin-top:12px">
 <div class="section" style="margin:0 0 6px">Test reflection</div>
@@ -120,6 +83,19 @@
 <div class="notice" style="margin-top:12px">Analytics are estimates based only on data you enter. A score projection is a trend indicator, not a prediction or guarantee of your JEE result. Small samples can be misleading.</div>
 </section>
 <section id="chapters" class="view"><div class="section" style="margin-top:4px">Chapter intelligence</div><div class="sub">Built from your question-wise logs and optional quick-entry chapter splits.</div><div class="card" style="margin-top:12px"><div class="field"><label>Filter subject</label><select id="chapterFilter" onchange="renderChapters()"><option>All</option><option>Physics</option><option>Chemistry</option><option>Mathematics</option></select></div><div id="chapterTable"><div class="empty">Question-wise logs are needed for chapter-level analytics.</div></div></div></section>
+<section id="syllabus" class="view">
+<div class="section" style="margin-top:4px">My JEE syllabus</div><div class="sub">Track chapter coverage across Physics, Chemistry and Mathematics. Your progress is saved on this device.</div>
+<div class="grid" style="margin-top:14px"><div class="card"><div class="label">Total chapters</div><div class="metric" id="syTotal">0</div></div><div class="card"><div class="label">Completed</div><div class="metric" id="syDone">0</div></div><div class="card"><div class="label">Overall progress</div><div class="metric" id="syPercent">0%</div></div><div class="card"><div class="label">Needs attention</div><div class="metric" id="syPending">0</div></div></div>
+<div class="card" style="margin-top:12px"><b>Add syllabus chapter</b><div class="formgrid"><div class="field"><label>Subject</label><select id="sySubject"><option>Physics</option><option>Chemistry</option><option>Mathematics</option></select></div><div class="field"><label>Chapter name</label><input id="syChapter" placeholder="e.g. Electrostatics"></div><div class="field"><label>Current status</label><select id="syStatus"><option>Not started</option><option>Learning</option><option>Practicing</option><option>Revision</option><option>Completed</option></select></div><div class="field"><label>Completion (%)</label><input id="syProgress" type="number" min="0" max="100" value="0"></div><div class="field full"><label>Notes / next task (optional)</label><input id="syNotes" placeholder="e.g. Finish PYQs and revise formulas"></div></div><button class="btn" onclick="addSyllabusItem()">＋ Add to syllabus</button><div class="sub" id="syMsg" style="margin-top:8px"></div></div>
+<div class="row between" style="margin-top:18px"><b>Chapter tracker</b><select id="syFilter" style="max-width:160px" onchange="renderSyllabus()"><option>All</option><option>Physics</option><option>Chemistry</option><option>Mathematics</option></select></div><div id="syList" class="list" style="margin-top:10px"><div class="empty">Add chapters to start tracking your syllabus.</div></div>
+<div class="notice" style="margin-top:12px">Tip: mark a chapter Completed only after theory, practice and revision are reasonably done. You can update its status and progress any time.</div>
+</section>
+<section id="testSyllabus" class="view">
+<div class="section" style="margin-top:4px">Test-wise syllabus</div><div class="sub">See which chapters appeared in each test you have recorded. This does not change your personal study completion.</div>
+<div class="grid" style="margin-top:14px"><div class="card"><div class="label">Tests mapped</div><div class="metric" id="tsTests">0</div></div><div class="card"><div class="label">Unique chapters tested</div><div class="metric" id="tsChapters">0</div></div><div class="card"><div class="label">Study chapters not yet tested</div><div class="metric" id="tsUntested">0</div></div><div class="card"><div class="label">Tested chapters also studied</div><div class="metric" id="tsOverlap">0</div></div></div>
+<div class="section">Recorded test coverage</div><div id="testSyllabusList" class="list"><div class="empty">Save a test and select its chapters to see its syllabus here.</div></div>
+<div class="section">Studied but not yet tested</div><div id="untestedChapters" class="list"><div class="empty">No chapters to show.</div></div>
+</section>
 <section id="mistakes" class="view"><div class="section" style="margin-top:4px">Mistake book</div><div class="sub">Patterns matter more than one bad score.</div><div id="mistakeSummary" class="grid" style="margin-top:12px"></div><div class="card" style="margin-top:12px"><div id="mistakeList" class="list"><div class="empty">No mistakes logged yet. Use question-wise entry to record them.</div></div></div></section>
 <section id="reports" class="view"><div class="section" style="margin-top:4px">Reports & backup</div><div class="sub">Your records stay on this device unless you export a backup.</div><div class="grid" style="margin-top:14px">
 <div class="card"><b>Export backup</b><p class="sub">Download all tests as JSON. Keep this file safe.</p><button class="btn" onclick="exportBackup()">Export JSON</button></div>
@@ -127,7 +103,7 @@
 <div class="card"><b>Download report</b><p class="sub">Create a printable summary of your test history.</p><button class="btn secondary" onclick="printReport()">Print / Save PDF</button></div>
 <div class="card"><b>CSV export</b><p class="sub">Open test summaries in a spreadsheet.</p><button class="btn secondary" onclick="exportCSV()">Export CSV</button></div>
 </div><div class="notice" style="margin-top:14px">Important: browser storage can be cleared by Android or browser settings. Export JSON regularly. The app does not upload your data to a server.</div></section>
-<section id="settings" class="view"><div class="section" style="margin-top:4px">Settings</div><div class="card"><div class="formgrid"><div class="field"><label>Custom positive marks</label><input type="number" id="customPlus" value="4"></div><div class="field"><label>Custom negative marks</label><input type="number" id="customMinus" value="-1"></div><div class="field"><label>Target score</label><input type="number" id="targetScore" value="250"></div><div class="field"><label>Target accuracy (%)</label><input type="number" id="targetAccuracy" value="85"></div></div><button class="btn" onclick="saveSettings()">Save settings</button></div><div class="card" style="margin-top:12px"><b>Data management</b><p class="sub">Delete all locally stored test records. This cannot be undone unless you have a backup.</p><button class="btn danger" onclick="clearAll()">Delete all data</button></div><p class="sub" style="margin-top:15px">JEE Test Analysis Pro · Version 4.0 · Offline-first</p></section>
+<section id="settings" class="view"><div class="section" style="margin-top:4px">Settings</div><div class="card"><div class="formgrid"><div class="field"><label>Custom positive marks</label><input type="number" id="customPlus" value="4"></div><div class="field"><label>Custom negative marks</label><input type="number" id="customMinus" value="-1"></div><div class="field"><label>Target score</label><input type="number" id="targetScore" value="250"></div><div class="field"><label>Target accuracy (%)</label><input type="number" id="targetAccuracy" value="85"></div></div><button class="btn" onclick="saveSettings()">Save settings</button></div><div class="card" style="margin-top:12px"><b>Data management</b><p class="sub">Delete all locally stored test records. This cannot be undone unless you have a backup.</p><button class="btn danger" onclick="clearAll()">Delete all data</button></div><p class="sub" style="margin-top:15px">JEE Test Analysis Pro · Version 3.2 · Offline-first</p></section>
 <section id="detail" class="view"><div class="row between"><button class="btn secondary small" onclick="show('tests')">← Back</button><button class="btn small" onclick="editCurrent()">Edit test</button></div><div id="detailContent"></div></section>
 </main><footer class="bottom"><span>Made for consistent analysis · Data saved locally on this device</span></footer>
-<script src="app.js?v=4.0"></script></body></html>
+<script src="app.js"></script></body></html>
